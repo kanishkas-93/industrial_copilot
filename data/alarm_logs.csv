@@ -1,0 +1,4 @@
+alarm_id,machine_id,alarm,severity,cause,solution,date
+A001,M001,High Temperature,HIGH,Cooling System Failure,Inspect cooling fan and ventilation,2026-08-01 19:40
+A002,M002,High Vibration,MEDIUM,Bearing Failure,Inspect motor bearing,2026-08-02 16:20
+A003,M001,Motor Overload,HIGH,Excessive Load,Check motor load and current,2026-08-03 11:30

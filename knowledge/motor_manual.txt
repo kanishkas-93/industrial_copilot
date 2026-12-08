@@ -1,0 +1,45 @@
+MOTOR 1 OPERATING AND MAINTENANCE MANUAL
+
+Machine: Motor 1
+Machine ID: M001
+
+Normal Operating Conditions:
+- Temperature: 40°C to 90°C
+- Rated Current: 5 A
+- Vibration: Below 4 mm/s
+
+HIGH TEMPERATURE
+If the motor temperature exceeds 90°C, inspect the cooling system.
+Possible causes:
+1. Cooling fan failure
+2. Poor ventilation
+3. Excessive machine load
+4. Dust accumulation
+
+Recommended actions:
+1. Check whether the cooling fan is operating.
+2. Check ventilation openings.
+3. Check motor current.
+4. Inspect the motor for excessive load.
+5. Clean dust from the cooling system.
+
+HIGH VIBRATION
+High vibration may indicate:
+1. Bearing wear
+2. Shaft misalignment
+3. Loose components
+
+Recommended actions:
+1. Inspect bearings.
+2. Check shaft alignment.
+3. Check mounting bolts.
+
+MOTOR OVERLOAD
+If current exceeds the rated current:
+1. Check machine load.
+2. Check motor current.
+3. Inspect mechanical components.
+4. Do not repeatedly restart an overloaded motor.
+
+IMPORTANT:
+The AI system provides decision support. Final maintenance and safety decisions must be made by qualified personnel.

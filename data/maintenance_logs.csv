@@ -1,0 +1,4 @@
+maintenance_id,machine_id,date,problem,action_taken,technician_notes
+MT001,M001,2026-07-15,Motor overheating,Cooling fan replaced,Fan airflow was reduced
+MT002,M002,2026-07-20,High vibration,Bearing replaced,Bearing showed wear
+MT003,M001,2026-07-30,Cooling fan noise,Fan cleaned and lubricated,Dust accumulation found
